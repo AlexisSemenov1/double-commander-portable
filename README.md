@@ -62,3 +62,4 @@ Set up the directory hotlist before you open a single folder. Two or three entri
 Double Commander is an open source project, and the portable Windows build is redistributed by its own maintainers and community mirrors. Windows is a trademark of Microsoft Corporation. Feature availability can differ between releases, so check the project changelog.
 
 <!-- m:f8e0bee31e -->
+
